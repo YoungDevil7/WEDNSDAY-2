@@ -1,0 +1,20 @@
+[
+  {
+    "case_id": "C-00",
+    "label": "baseline_signed",
+    "ok": true,
+    "latency_ms": 88.141,
+    "rss_kb": 20504,
+    "error": "",
+    "iteration": 1
+  },
+  {
+    "case_id": "C-01",
+    "label": "signature_tamper",
+    "ok": false,
+    "latency_ms": 7.596,
+    "rss_kb": 0,
+    "error": "SIGNATURE_INVALID",
+    "iteration": 2
+  }
+]

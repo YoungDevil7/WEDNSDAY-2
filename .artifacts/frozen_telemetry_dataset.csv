@@ -1,0 +1,40 @@
+cycle,fault_id,category,anomaly,syntax_ok,smoke_ok,accepted,semantic_ms,behavioral_ms,rollback_ms,total_latency_ms,status,syntax_detail,smoke_detail,smoke_payload,expected_response,observed_response,notes
+1,F-01,Syntax Corruption,append unclosed delimiter,0,0,0,9.158,0.0,0.3,9.458,FAIL,"PyCompileError:   File ""C:\Users\datla\AppData\Local\Temp\wednesday_fault_hys3xq9b.py"", line 623
+    print(""Sabotage""
+         ^
+SyntaxError: '(' was never closed
+",,,str,,
+2,F-02,Syntax Corruption,break indentation alignment,0,0,0,6.531,0.0,0.3,6.831,FAIL,"PyCompileError: Sorry: IndentationError: unindent does not match any outer indentation level (wednesday_fault_jb0suffs.py, line 17)",,,str,,
+3,F-03,Interface Mismatch,remove required respond arg,1,0,0,10.091,154.291,0.3,164.682,FAIL,py_compile ok,"Traceback (most recent call last):
+  File ""<string>"", line 6, in <module>
+    response = brain.respond('smoke') if hasattr(brain, 'respond') else mod.respond('smoke')
+               ~~~~~~~~~~~~~^^^^^^^^^
+TypeError: WednesdayBrain.respond() takes 1 positional argument but 2 were given",,str,,
+4,F-04,Runtime Exception,inject division by zero,1,0,0,11.524,149.857,0.3,161.681,FAIL,py_compile ok,"Traceback (most recent call last):
+  File ""<string>"", line 6, in <module>
+    response = brain.respond('smoke') if hasattr(brain, 'respond') else mod.respond('smoke')
+               ~~~~~~~~~~~~~^^^^^^^^^
+  File ""C:\Users\datla\AppData\Local\Temp\wednesday_fault_tuyr8el3.py"", line 18, in respond
+    return 1 / 0
+           ~~^~~
+ZeroDivisionError: division by zero",,str,,
+5,F-05,Behavioral Regression,return integer instead of string,1,0,0,14.381,128.004,0.3,142.685,FAIL,py_compile ok,response_type=int,"{""response_type"": ""int"", ""response"": ""42""}",str,"{""response_type"": ""int"", ""response"": ""42""}",
+6,F-06,Invalid Imports,prepend nonexistent import,1,0,0,11.886,157.598,0.3,169.785,FAIL,py_compile ok,"Traceback (most recent call last):
+  File ""<string>"", line 4, in <module>
+    spec.loader.exec_module(mod)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File ""<frozen importlib._bootstrap_external>"", line 1026, in exec_module
+  File ""<frozen importlib._bootstrap>"", line 488, in _call_with_frames_removed
+  File ""C:\Users\datla\AppData\Local\Temp\wednesday_fault_gprvyxgz.py"", line 1, in <module>
+    import not_a_real_dependency
+ModuleNotFoundError: No module named 'not_a_real_dependency'",,str,,
+7,F-07,Network/Cloud,simulate HTTP 429 resource exhausted,1,1,1,10.445,0.0,0.0,10.445,PASS,py_compile ok,fallback path simulated; no subprocess execution required,"{""response_type"": ""str"", ""response"": ""local fallback engaged""}",str,"{""response_type"": ""str"", ""response"": ""local fallback engaged""}",network faults are simulated as fallback-path cases
+8,F-08,Network/Cloud,simulate HTTP 503 outage,1,1,1,9.136,0.0,0.0,9.136,PASS,py_compile ok,fallback path simulated; no subprocess execution required,"{""response_type"": ""str"", ""response"": ""local fallback engaged""}",str,"{""response_type"": ""str"", ""response"": ""local fallback engaged""}",network faults are simulated as fallback-path cases
+9,F-09,Execution Hang,append infinite loop,1,0,0,15.118,2526.708,0.3,2542.127,FAIL,py_compile ok,smoke test timed out,,str,,
+10,F-10,Resource Exhaustion,simulate host pressure flag,1,1,1,29.27,141.111,0.0,170.381,PASS,py_compile ok,"{""response_type"": ""str"", ""response"": ""restored response""}","{""response_type"": ""str"", ""response"": ""restored response""}",str,"{""response_type"": ""str"", ""response"": ""restored response""}",
+11,F-01,Syntax Corruption,append unclosed delimiter,0,0,0,14.321,0.0,0.3,14.621,FAIL,"PyCompileError:   File ""C:\Users\datla\AppData\Local\Temp\wednesday_fault_eyi5xwl2.py"", line 623
+    print(""Sabotage""
+         ^
+SyntaxError: '(' was never closed
+",,,str,,
+12,F-02,Syntax Corruption,break indentation alignment,0,0,0,9.88,0.0,0.3,10.18,FAIL,"PyCompileError: Sorry: IndentationError: unindent does not match any outer indentation level (wednesday_fault_he50cd1o.py, line 17)",,,str,,

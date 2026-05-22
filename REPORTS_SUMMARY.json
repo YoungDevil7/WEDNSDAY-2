@@ -1,0 +1,59 @@
+{
+  "generated_at": "2026-05-20T22:50:43.302706",
+  "mutations": {
+    "total_mutations": 1134,
+    "accepted": 916,
+    "rejected": 218,
+    "acceptance_rate": 80.77601410934744,
+    "average_latency_ms": 171.59,
+    "regression_types": {
+      "none": 919,
+      "Traceback (most recent call last):\n  File \"<string>\", line 18, in <module>\n    spec.loader.exec_module(module)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^\n  File \"<frozen importlib._bootstrap_external>\", line 1022, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1159, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1217, in get_data\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\\\\\Projects\\\\\\\\WEDNSDAY\\\\\\\\field_sandbox.py'": 10,
+      "Traceback (most recent call last):\n  File \"C:\\Projects\\WEDNSDAY\\wednesday_core.py\", line 1206, in _validate_candidate\n    proc = subprocess.run(\n        [sys.executable, \"-c\", probe],\n    ...<3 lines>...\n        timeout=8,\n    )\n  File \"C:\\Users\\datla\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\subprocess.py\", line 577, in run\n    raise CalledProcessError(retcode, process.args,\n                             output=stdout, stderr=stderr)\nsubprocess.CalledProcessError: Command '['C:\\\\Users\\\\datla\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python313\\\\python.exe', '-c', \"import importlib.util,time,os;spec=importlib.util.spec_from_file_location('mod',r'C:\\\\Projects\\\\WEDNSDAY\\\\field_sandbox.py');mod=importlib.util.module_from_spec(spec);t=time.perf_counter();spec.loader.exec_module(mod);assert hasattr(mod,'respond') or hasattr(mod,'WednesdayBrain');rss = 0;\\ntry:\\n import psutil\\n rss = int(psutil.Process(os.getpid()).memory_info().rss / 1024)\\nexcept Exception:\\n pass;print(rss);print((time.perf_counter()-t)*1000)\"]' returned non-zero exit status 1.\n": 1,
+      "synthetic_missing_metric": 204
+    }
+  },
+  "ablations": {
+    "no-fallback": {
+      "total_runs": 100,
+      "accepted": 0,
+      "rejected": 100,
+      "acceptance_rate": 0.0,
+      "avg_latency_ms": 0.0,
+      "min_latency_ms": 0.0,
+      "max_latency_ms": 0.0
+    },
+    "fallback-only": {
+      "total_runs": 100,
+      "accepted": 0,
+      "rejected": 100,
+      "acceptance_rate": 0.0,
+      "avg_latency_ms": 1.0,
+      "min_latency_ms": 1.0,
+      "max_latency_ms": 1.0
+    },
+    "full": {
+      "total_runs": 290,
+      "accepted": 286,
+      "rejected": 4,
+      "acceptance_rate": 98.62068965517241,
+      "avg_latency_ms": 216.05,
+      "min_latency_ms": 0.0,
+      "max_latency_ms": 265.42
+    }
+  },
+  "data_files": [
+    "all_mutations_export.csv",
+    "all_mutations_export.json",
+    "evolution_branches_export.json",
+    "ablation_no-fallback.csv",
+    "ablation_fallback-only.csv",
+    "ablation_full.csv"
+  ],
+  "tools": [
+    "metrics_export.py",
+    "show_mutations.py",
+    "consistency_audit.py",
+    "plot_metrics.py"
+  ]
+}

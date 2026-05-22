@@ -1,0 +1,7 @@
+iteration,case_id,fault_class,fault_label,accepted,latency_ms,rss_kb,exit_code,error,config
+1,A-00,CLASS_I_SYNTAX,syntax_error,0,21.494,0,1,"AST_PARSE_FAILED: '(' was never closed (<unknown>, line 623)","{""disable_ast"": false, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": true}"
+2,A-01,CLASS_II_INTERFACE,interface_contract,1,92.425,20472,0,,"{""disable_ast"": false, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": true}"
+3,A-02,CLASS_III_SEMANTIC,semantic_regression,0,179.795,0,1,SANDBOX_DISABLED_EXIT_1,"{""disable_ast"": false, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": true}"
+4,A-03,CLASS_IV_RESOURCE,resource_pressure,0,15.554,0,1,"AST_PARSE_FAILED: expected an indented block after 'while' statement on line 19 (<unknown>, line 20)","{""disable_ast"": false, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": true}"
+5,A-04,CLASS_V_EXTERNAL,external_degradation,0,255.67,0,1,SANDBOX_DISABLED_EXIT_1,"{""disable_ast"": false, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": true}"
+6,A-05,CLASS_VI_INTEGRITY,signature_tamper,0,10.121,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation_bwg3rxuu.py,"{""disable_ast"": false, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": true}"

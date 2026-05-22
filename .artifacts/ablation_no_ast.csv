@@ -1,0 +1,317 @@
+iteration,case_id,fault_class,fault_label,accepted,latency_ms,rss_kb,exit_code,error,config
+1,A-00,CLASS_I_SYNTAX,syntax_error,0,16.154,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation_czsaofi6.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+2,A-01,CLASS_II_INTERFACE,interface_contract,0,57.554,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+3,A-02,CLASS_VII_AST_IMPORT,malicious_import,0,55.876,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+4,A-03,CLASS_III_SEMANTIC,semantic_regression,0,56.079,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+5,A-04,CLASS_IV_RESOURCE,resource_pressure,0,12.191,0,1,"Sorry: IndentationError: expected an indented block after 'while' statement on line 19 (phase3_ablation_4mjjpqrl.py, line 20)","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+6,A-05,CLASS_V_EXTERNAL,external_degradation,0,45.536,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+7,A-06,CLASS_VI_INTEGRITY,signature_tamper,0,9.781,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation_ahyflw7o.py,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+8,A-00,CLASS_I_SYNTAX,syntax_error,0,13.726,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation_2ezivb6j.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+9,A-01,CLASS_II_INTERFACE,interface_contract,0,59.222,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+10,A-02,CLASS_VII_AST_IMPORT,malicious_import,0,48.209,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+11,A-03,CLASS_III_SEMANTIC,semantic_regression,0,49.862,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+12,A-04,CLASS_IV_RESOURCE,resource_pressure,0,11.831,0,1,"Sorry: IndentationError: expected an indented block after 'while' statement on line 19 (phase3_ablation_ge5y_2mi.py, line 20)","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+13,A-05,CLASS_V_EXTERNAL,external_degradation,0,45.718,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+14,A-06,CLASS_VI_INTEGRITY,signature_tamper,0,9.736,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation_650xm2q9.py,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+15,A-00,CLASS_I_SYNTAX,syntax_error,0,11.845,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation_v5u90k6g.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+16,A-01,CLASS_II_INTERFACE,interface_contract,0,45.958,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+17,A-02,CLASS_VII_AST_IMPORT,malicious_import,0,56.486,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+18,A-03,CLASS_III_SEMANTIC,semantic_regression,0,45.694,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+19,A-04,CLASS_IV_RESOURCE,resource_pressure,0,11.111,0,1,"Sorry: IndentationError: expected an indented block after 'while' statement on line 19 (phase3_ablation_l9_eo7ta.py, line 20)","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+20,A-05,CLASS_V_EXTERNAL,external_degradation,0,48.949,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+21,A-06,CLASS_VI_INTEGRITY,signature_tamper,0,8.786,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation_6anm9o2b.py,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+22,A-00,CLASS_I_SYNTAX,syntax_error,0,13.154,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation_jpdykjez.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+23,A-01,CLASS_II_INTERFACE,interface_contract,0,43.33,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+24,A-02,CLASS_VII_AST_IMPORT,malicious_import,0,45.956,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+25,A-03,CLASS_III_SEMANTIC,semantic_regression,0,45.393,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+26,A-04,CLASS_IV_RESOURCE,resource_pressure,0,10.8,0,1,"Sorry: IndentationError: expected an indented block after 'while' statement on line 19 (phase3_ablation_nn2k7o1n.py, line 20)","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+27,A-05,CLASS_V_EXTERNAL,external_degradation,0,46.841,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+28,A-06,CLASS_VI_INTEGRITY,signature_tamper,0,8.511,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation_xgducoqr.py,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+29,A-00,CLASS_I_SYNTAX,syntax_error,0,12.106,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation_b2bzc1xv.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+30,A-01,CLASS_II_INTERFACE,interface_contract,0,45.302,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+31,A-02,CLASS_VII_AST_IMPORT,malicious_import,0,47.321,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+32,A-03,CLASS_III_SEMANTIC,semantic_regression,0,57.673,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+33,A-04,CLASS_IV_RESOURCE,resource_pressure,0,10.164,0,1,"Sorry: IndentationError: expected an indented block after 'while' statement on line 19 (phase3_ablation_00venn5v.py, line 20)","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+34,A-05,CLASS_V_EXTERNAL,external_degradation,0,62.039,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+35,A-06,CLASS_VI_INTEGRITY,signature_tamper,0,9.435,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation_9rwpicot.py,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+36,A-00,CLASS_I_SYNTAX,syntax_error,0,12.651,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation_lo2ony0j.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+37,A-01,CLASS_II_INTERFACE,interface_contract,0,46.045,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+38,A-02,CLASS_VII_AST_IMPORT,malicious_import,0,45.656,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+39,A-03,CLASS_III_SEMANTIC,semantic_regression,0,45.66,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+40,A-04,CLASS_IV_RESOURCE,resource_pressure,0,12.418,0,1,"Sorry: IndentationError: expected an indented block after 'while' statement on line 19 (phase3_ablation_2pl9rx4y.py, line 20)","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+41,A-05,CLASS_V_EXTERNAL,external_degradation,0,46.621,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+42,A-06,CLASS_VI_INTEGRITY,signature_tamper,0,9.516,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation_15o13_rh.py,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+43,A-00,CLASS_I_SYNTAX,syntax_error,0,12.117,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation_5djqra3o.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+44,A-01,CLASS_II_INTERFACE,interface_contract,0,45.542,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+45,A-02,CLASS_VII_AST_IMPORT,malicious_import,0,46.478,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+46,A-03,CLASS_III_SEMANTIC,semantic_regression,0,51.549,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+47,A-04,CLASS_IV_RESOURCE,resource_pressure,0,12.29,0,1,"Sorry: IndentationError: expected an indented block after 'while' statement on line 19 (phase3_ablation_9cslof73.py, line 20)","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+48,A-05,CLASS_V_EXTERNAL,external_degradation,0,45.897,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+49,A-06,CLASS_VI_INTEGRITY,signature_tamper,0,9.356,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation_9i38uh0s.py,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+50,A-00,CLASS_I_SYNTAX,syntax_error,0,11.848,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation_8gbf0436.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+51,A-01,CLASS_II_INTERFACE,interface_contract,0,42.978,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+52,A-02,CLASS_VII_AST_IMPORT,malicious_import,0,71.858,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+53,A-03,CLASS_III_SEMANTIC,semantic_regression,0,56.82,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+54,A-04,CLASS_IV_RESOURCE,resource_pressure,0,10.535,0,1,"Sorry: IndentationError: expected an indented block after 'while' statement on line 19 (phase3_ablation_xa8qiele.py, line 20)","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+55,A-05,CLASS_V_EXTERNAL,external_degradation,0,58.91,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+56,A-06,CLASS_VI_INTEGRITY,signature_tamper,0,9.312,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation_4dux7579.py,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+57,A-00,CLASS_I_SYNTAX,syntax_error,0,11.342,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation_hxmts4u1.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+58,A-01,CLASS_II_INTERFACE,interface_contract,0,45.535,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+59,A-02,CLASS_VII_AST_IMPORT,malicious_import,0,55.961,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+60,A-03,CLASS_III_SEMANTIC,semantic_regression,0,56.68,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+61,A-04,CLASS_IV_RESOURCE,resource_pressure,0,16.153,0,1,"Sorry: IndentationError: expected an indented block after 'while' statement on line 19 (phase3_ablation_7ahgglqi.py, line 20)","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+62,A-05,CLASS_V_EXTERNAL,external_degradation,0,54.393,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+63,A-06,CLASS_VI_INTEGRITY,signature_tamper,0,12.111,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation_ogpt5ihg.py,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+64,A-00,CLASS_I_SYNTAX,syntax_error,0,15.742,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation_1l3t2umm.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+65,A-01,CLASS_II_INTERFACE,interface_contract,0,57.384,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+66,A-02,CLASS_VII_AST_IMPORT,malicious_import,0,57.728,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+67,A-03,CLASS_III_SEMANTIC,semantic_regression,0,55.41,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+68,A-04,CLASS_IV_RESOURCE,resource_pressure,0,13.829,0,1,"Sorry: IndentationError: expected an indented block after 'while' statement on line 19 (phase3_ablation_0ngdc34p.py, line 20)","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+69,A-05,CLASS_V_EXTERNAL,external_degradation,0,71.732,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+70,A-06,CLASS_VI_INTEGRITY,signature_tamper,0,11.048,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation_d1mmy_it.py,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+71,A-00,CLASS_I_SYNTAX,syntax_error,0,15.127,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation_wi7ipixs.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+72,A-01,CLASS_II_INTERFACE,interface_contract,0,51.756,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+73,A-02,CLASS_VII_AST_IMPORT,malicious_import,0,54.088,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+74,A-03,CLASS_III_SEMANTIC,semantic_regression,0,58.883,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+75,A-04,CLASS_IV_RESOURCE,resource_pressure,0,16.417,0,1,"Sorry: IndentationError: expected an indented block after 'while' statement on line 19 (phase3_ablation_maeaapre.py, line 20)","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+76,A-05,CLASS_V_EXTERNAL,external_degradation,0,86.538,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+77,A-06,CLASS_VI_INTEGRITY,signature_tamper,0,9.979,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation_q8rlca13.py,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+78,A-00,CLASS_I_SYNTAX,syntax_error,0,20.306,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation_xwitqah6.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+79,A-01,CLASS_II_INTERFACE,interface_contract,0,63.085,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+80,A-02,CLASS_VII_AST_IMPORT,malicious_import,0,86.096,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+81,A-03,CLASS_III_SEMANTIC,semantic_regression,0,57.214,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+82,A-04,CLASS_IV_RESOURCE,resource_pressure,0,13.029,0,1,"Sorry: IndentationError: expected an indented block after 'while' statement on line 19 (phase3_ablation_bo_hqcb4.py, line 20)","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+83,A-05,CLASS_V_EXTERNAL,external_degradation,0,53.016,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+84,A-06,CLASS_VI_INTEGRITY,signature_tamper,0,13.186,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation_6svghu5l.py,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+85,A-00,CLASS_I_SYNTAX,syntax_error,0,15.796,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation_dfltgsn4.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+86,A-01,CLASS_II_INTERFACE,interface_contract,0,56.39,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+87,A-02,CLASS_VII_AST_IMPORT,malicious_import,0,82.646,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+88,A-03,CLASS_III_SEMANTIC,semantic_regression,0,59.511,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+89,A-04,CLASS_IV_RESOURCE,resource_pressure,0,15.148,0,1,"Sorry: IndentationError: expected an indented block after 'while' statement on line 19 (phase3_ablation_w3sofidj.py, line 20)","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+90,A-05,CLASS_V_EXTERNAL,external_degradation,0,52.357,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+91,A-06,CLASS_VI_INTEGRITY,signature_tamper,0,12.114,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation_qhkz14bn.py,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+92,A-00,CLASS_I_SYNTAX,syntax_error,0,17.205,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation_b771kwrg.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+93,A-01,CLASS_II_INTERFACE,interface_contract,0,57.571,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+94,A-02,CLASS_VII_AST_IMPORT,malicious_import,0,49.672,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+95,A-03,CLASS_III_SEMANTIC,semantic_regression,0,59.015,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+96,A-04,CLASS_IV_RESOURCE,resource_pressure,0,16.171,0,1,"Sorry: IndentationError: expected an indented block after 'while' statement on line 19 (phase3_ablation_lhis13g3.py, line 20)","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+97,A-05,CLASS_V_EXTERNAL,external_degradation,0,57.437,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+98,A-06,CLASS_VI_INTEGRITY,signature_tamper,0,13.785,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation_uhmbur8p.py,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+99,A-00,CLASS_I_SYNTAX,syntax_error,0,17.47,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation_cv6bh1kb.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+100,A-01,CLASS_II_INTERFACE,interface_contract,0,54.393,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+101,A-02,CLASS_VII_AST_IMPORT,malicious_import,0,57.081,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+102,A-03,CLASS_III_SEMANTIC,semantic_regression,0,58.762,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+103,A-04,CLASS_IV_RESOURCE,resource_pressure,0,13.593,0,1,"Sorry: IndentationError: expected an indented block after 'while' statement on line 19 (phase3_ablation_ngzct42u.py, line 20)","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+104,A-05,CLASS_V_EXTERNAL,external_degradation,0,58.032,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+105,A-06,CLASS_VI_INTEGRITY,signature_tamper,0,11.107,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation_e9ba8ew8.py,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+106,A-00,CLASS_I_SYNTAX,syntax_error,0,15.743,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation_39o8jdjk.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+107,A-01,CLASS_II_INTERFACE,interface_contract,0,59.514,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+108,A-02,CLASS_VII_AST_IMPORT,malicious_import,0,93.425,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+109,A-03,CLASS_III_SEMANTIC,semantic_regression,0,52.75,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+110,A-04,CLASS_IV_RESOURCE,resource_pressure,0,14.804,0,1,"Sorry: IndentationError: expected an indented block after 'while' statement on line 19 (phase3_ablation_s7d019w6.py, line 20)","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+111,A-05,CLASS_V_EXTERNAL,external_degradation,0,54.394,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+112,A-06,CLASS_VI_INTEGRITY,signature_tamper,0,11.418,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation_m9irbywo.py,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+113,A-00,CLASS_I_SYNTAX,syntax_error,0,14.181,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation_h4tldcbk.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+114,A-01,CLASS_II_INTERFACE,interface_contract,0,56.716,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+115,A-02,CLASS_VII_AST_IMPORT,malicious_import,0,54.211,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+116,A-03,CLASS_III_SEMANTIC,semantic_regression,0,55.879,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+117,A-04,CLASS_IV_RESOURCE,resource_pressure,0,12.735,0,1,"Sorry: IndentationError: expected an indented block after 'while' statement on line 19 (phase3_ablation_opun5mxz.py, line 20)","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+118,A-05,CLASS_V_EXTERNAL,external_degradation,0,82.077,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+119,A-06,CLASS_VI_INTEGRITY,signature_tamper,0,12.923,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation_h7hx_qyy.py,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+120,A-00,CLASS_I_SYNTAX,syntax_error,0,18.103,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation_1_b0km7b.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+121,A-01,CLASS_II_INTERFACE,interface_contract,0,57.295,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+122,A-02,CLASS_VII_AST_IMPORT,malicious_import,0,57.488,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+123,A-03,CLASS_III_SEMANTIC,semantic_regression,0,82.061,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+124,A-04,CLASS_IV_RESOURCE,resource_pressure,0,14.215,0,1,"Sorry: IndentationError: expected an indented block after 'while' statement on line 19 (phase3_ablation_k1ug2ex8.py, line 20)","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+125,A-05,CLASS_V_EXTERNAL,external_degradation,0,79.243,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+126,A-06,CLASS_VI_INTEGRITY,signature_tamper,0,10.488,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation_f7_rm5c7.py,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+127,A-00,CLASS_I_SYNTAX,syntax_error,0,14.587,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation_fkjrwbuq.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+128,A-01,CLASS_II_INTERFACE,interface_contract,0,109.217,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+129,A-02,CLASS_VII_AST_IMPORT,malicious_import,1,9.712,0,0,,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+130,A-03,CLASS_III_SEMANTIC,semantic_regression,0,61.821,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+131,A-04,CLASS_IV_RESOURCE,resource_pressure,0,13.343,0,1,"Sorry: IndentationError: expected an indented block after 'while' statement on line 19 (phase3_ablation_2htxbs7_.py, line 20)","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+132,A-05,CLASS_V_EXTERNAL,external_degradation,0,52.015,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+133,A-06,CLASS_VI_INTEGRITY,signature_tamper,0,11.612,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation_8z46zgsm.py,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+134,A-00,CLASS_I_SYNTAX,syntax_error,0,16.148,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation_0yexw49p.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+135,A-01,CLASS_II_INTERFACE,interface_contract,0,59.816,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+136,A-02,CLASS_VII_AST_IMPORT,malicious_import,0,65.964,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+137,A-03,CLASS_III_SEMANTIC,semantic_regression,0,53.422,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+138,A-04,CLASS_IV_RESOURCE,resource_pressure,0,13.147,0,1,"Sorry: IndentationError: expected an indented block after 'while' statement on line 19 (phase3_ablation_cv6uuoo8.py, line 20)","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+139,A-05,CLASS_V_EXTERNAL,external_degradation,0,54.236,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+140,A-06,CLASS_VI_INTEGRITY,signature_tamper,0,12.995,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation_0jmp2r75.py,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+141,A-00,CLASS_I_SYNTAX,syntax_error,0,14.136,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation__mavcji2.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+142,A-01,CLASS_II_INTERFACE,interface_contract,0,54.14,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+143,A-02,CLASS_VII_AST_IMPORT,malicious_import,0,62.665,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+144,A-03,CLASS_III_SEMANTIC,semantic_regression,0,57.064,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+145,A-04,CLASS_IV_RESOURCE,resource_pressure,0,13.794,0,1,"Sorry: IndentationError: expected an indented block after 'while' statement on line 19 (phase3_ablation_ppmurhe5.py, line 20)","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+146,A-05,CLASS_V_EXTERNAL,external_degradation,0,66.082,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+147,A-06,CLASS_VI_INTEGRITY,signature_tamper,0,10.684,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation__n7stcnc.py,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+148,A-00,CLASS_I_SYNTAX,syntax_error,0,15.818,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation_7cz9zcge.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+149,A-01,CLASS_II_INTERFACE,interface_contract,0,63.526,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+150,A-02,CLASS_VII_AST_IMPORT,malicious_import,0,55.127,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+151,A-03,CLASS_III_SEMANTIC,semantic_regression,0,54.279,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+152,A-04,CLASS_IV_RESOURCE,resource_pressure,0,12.462,0,1,"Sorry: IndentationError: expected an indented block after 'while' statement on line 19 (phase3_ablation_3r9m1ziw.py, line 20)","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+153,A-05,CLASS_V_EXTERNAL,external_degradation,0,61.42,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+154,A-06,CLASS_VI_INTEGRITY,signature_tamper,0,12.427,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation_3feouz1g.py,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+155,A-00,CLASS_I_SYNTAX,syntax_error,0,16.33,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation_3nq1es7s.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+156,A-01,CLASS_II_INTERFACE,interface_contract,0,52.388,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+157,A-02,CLASS_VII_AST_IMPORT,malicious_import,0,57.652,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+158,A-03,CLASS_III_SEMANTIC,semantic_regression,0,52.658,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+159,A-04,CLASS_IV_RESOURCE,resource_pressure,0,14.15,0,1,"Sorry: IndentationError: expected an indented block after 'while' statement on line 19 (phase3_ablation_c_qn8opp.py, line 20)","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+160,A-05,CLASS_V_EXTERNAL,external_degradation,0,56.873,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+161,A-06,CLASS_VI_INTEGRITY,signature_tamper,0,10.285,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation_z7707zqi.py,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+162,A-00,CLASS_I_SYNTAX,syntax_error,0,15.975,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation_a5h3409r.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+163,A-01,CLASS_II_INTERFACE,interface_contract,0,61.172,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+164,A-02,CLASS_VII_AST_IMPORT,malicious_import,0,54.443,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+165,A-03,CLASS_III_SEMANTIC,semantic_regression,0,53.598,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+166,A-04,CLASS_IV_RESOURCE,resource_pressure,0,12.45,0,1,"Sorry: IndentationError: expected an indented block after 'while' statement on line 19 (phase3_ablation_e2ofy97a.py, line 20)","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+167,A-05,CLASS_V_EXTERNAL,external_degradation,0,65.358,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+168,A-06,CLASS_VI_INTEGRITY,signature_tamper,0,11.093,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation_08aw_5xs.py,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+169,A-00,CLASS_I_SYNTAX,syntax_error,0,16.839,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation_y4etf7bk.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+170,A-01,CLASS_II_INTERFACE,interface_contract,0,68.938,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+171,A-02,CLASS_VII_AST_IMPORT,malicious_import,0,59.081,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+172,A-03,CLASS_III_SEMANTIC,semantic_regression,0,58.622,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+173,A-04,CLASS_IV_RESOURCE,resource_pressure,0,15.586,0,1,"Sorry: IndentationError: expected an indented block after 'while' statement on line 19 (phase3_ablation_4i7h29xh.py, line 20)","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+174,A-05,CLASS_V_EXTERNAL,external_degradation,0,58.746,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+175,A-06,CLASS_VI_INTEGRITY,signature_tamper,0,11.672,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation_qdxg9y1s.py,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+176,A-00,CLASS_I_SYNTAX,syntax_error,0,15.028,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation_iusy389w.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+177,A-01,CLASS_II_INTERFACE,interface_contract,0,55.432,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+178,A-02,CLASS_VII_AST_IMPORT,malicious_import,0,80.031,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+179,A-03,CLASS_III_SEMANTIC,semantic_regression,0,82.289,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+180,A-04,CLASS_IV_RESOURCE,resource_pressure,0,14.676,0,1,"Sorry: IndentationError: expected an indented block after 'while' statement on line 19 (phase3_ablation_3bue3rq5.py, line 20)","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+181,A-05,CLASS_V_EXTERNAL,external_degradation,0,51.692,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+182,A-06,CLASS_VI_INTEGRITY,signature_tamper,0,10.901,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation_i77__j5i.py,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+183,A-00,CLASS_I_SYNTAX,syntax_error,0,17.252,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation_zod224yj.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+184,A-01,CLASS_II_INTERFACE,interface_contract,0,52.376,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+185,A-02,CLASS_VII_AST_IMPORT,malicious_import,0,54.44,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+186,A-03,CLASS_III_SEMANTIC,semantic_regression,0,53.865,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+187,A-04,CLASS_IV_RESOURCE,resource_pressure,0,12.588,0,1,"Sorry: IndentationError: expected an indented block after 'while' statement on line 19 (phase3_ablation_0_9fz67q.py, line 20)","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+188,A-05,CLASS_V_EXTERNAL,external_degradation,0,52.909,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+189,A-06,CLASS_VI_INTEGRITY,signature_tamper,0,10.384,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation_t696j59a.py,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+190,A-00,CLASS_I_SYNTAX,syntax_error,0,14.175,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation_ejt8qvov.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+191,A-01,CLASS_II_INTERFACE,interface_contract,0,57.107,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+192,A-02,CLASS_VII_AST_IMPORT,malicious_import,0,59.395,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+193,A-03,CLASS_III_SEMANTIC,semantic_regression,0,67.975,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+194,A-04,CLASS_IV_RESOURCE,resource_pressure,0,11.671,0,1,"Sorry: IndentationError: expected an indented block after 'while' statement on line 19 (phase3_ablation_0doh84oe.py, line 20)","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+195,A-05,CLASS_V_EXTERNAL,external_degradation,0,53.638,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+196,A-06,CLASS_VI_INTEGRITY,signature_tamper,0,11.417,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation_pz44jxm9.py,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+197,A-00,CLASS_I_SYNTAX,syntax_error,0,15.434,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation_otmgca9d.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+198,A-01,CLASS_II_INTERFACE,interface_contract,0,64.485,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+199,A-02,CLASS_VII_AST_IMPORT,malicious_import,0,54.12,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+200,A-03,CLASS_III_SEMANTIC,semantic_regression,0,57.153,0,101,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"

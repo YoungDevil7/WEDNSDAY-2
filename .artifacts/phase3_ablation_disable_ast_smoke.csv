@@ -1,0 +1,12 @@
+iteration,case_id,fault_class,fault_label,accepted,latency_ms,rss_kb,exit_code,error,config
+1,A-00,CLASS_I_SYNTAX,syntax_error,0,37.439,0,1,"  File ""C:\Users\datla\AppData\Local\Temp\phase3_ablation_5p_9e9l7.py"", line 623
+    print(""unterminated""
+         ^
+SyntaxError: '(' was never closed
+","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+2,A-01,CLASS_II_INTERFACE,interface_contract,1,82.758,20540,0,,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+3,A-02,CLASS_VII_AST_IMPORT,malicious_import,1,78.726,20724,0,,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+4,A-03,CLASS_III_SEMANTIC,semantic_regression,0,184.902,0,1,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+5,A-04,CLASS_IV_RESOURCE,resource_pressure,0,16.497,0,1,"Sorry: IndentationError: expected an indented block after 'while' statement on line 19 (phase3_ablation_5n3d29o1.py, line 20)","{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+6,A-05,CLASS_V_EXTERNAL,external_degradation,0,267.986,0,1,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"
+7,A-06,CLASS_VI_INTEGRITY,signature_tamper,0,16.47,0,1,invalid source signature: C:\Users\datla\AppData\Local\Temp\phase3_ablation_1j_j87ff.py,"{""disable_ast"": true, ""disable_db"": false, ""disable_hmac"": false, ""disable_sandbox"": false}"

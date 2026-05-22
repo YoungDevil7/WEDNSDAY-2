@@ -1,0 +1,823 @@
+{
+  "ok": false,
+  "total_branches": 930,
+  "total_metrics": 1134,
+  "branches_no_mutation_id": {
+    "count": 0,
+    "samples": []
+  },
+  "branches_missing_metric": {
+    "count": 0,
+    "samples": []
+  },
+  "orphan_metrics": {
+    "count": 204,
+    "samples": [
+      {
+        "id": 1134,
+        "mutation_id": "AB-full-99-1779291167",
+        "timestamp": 1779291167.0912895,
+        "semantic_ms": 0.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 1091,
+        "mutation_id": "AB-full-84-1779291144",
+        "timestamp": 1779291144.3527513,
+        "semantic_ms": 0.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 1048,
+        "mutation_id": "AB-full-69-1779291121",
+        "timestamp": 1779291121.466768,
+        "semantic_ms": 0.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 1005,
+        "mutation_id": "AB-full-54-1779291098",
+        "timestamp": 1779291098.0565915,
+        "semantic_ms": 0.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 844,
+        "mutation_id": "AB-fallback-only-99-1779291006",
+        "timestamp": 1779291006.32411,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 843,
+        "mutation_id": "AB-fallback-only-98-1779291006",
+        "timestamp": 1779291006.0915546,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 842,
+        "mutation_id": "AB-fallback-only-97-1779291005",
+        "timestamp": 1779291005.8617582,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 841,
+        "mutation_id": "AB-fallback-only-96-1779291005",
+        "timestamp": 1779291005.61524,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 840,
+        "mutation_id": "AB-fallback-only-95-1779291005",
+        "timestamp": 1779291005.3898573,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 839,
+        "mutation_id": "AB-fallback-only-94-1779291005",
+        "timestamp": 1779291005.1510885,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 838,
+        "mutation_id": "AB-fallback-only-93-1779291004",
+        "timestamp": 1779291004.9196935,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 837,
+        "mutation_id": "AB-fallback-only-92-1779291004",
+        "timestamp": 1779291004.686284,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 836,
+        "mutation_id": "AB-fallback-only-91-1779291004",
+        "timestamp": 1779291004.4528983,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 835,
+        "mutation_id": "AB-fallback-only-90-1779291004",
+        "timestamp": 1779291004.2216134,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 834,
+        "mutation_id": "AB-fallback-only-89-1779291003",
+        "timestamp": 1779291003.9672263,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 833,
+        "mutation_id": "AB-fallback-only-88-1779291003",
+        "timestamp": 1779291003.7319632,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 832,
+        "mutation_id": "AB-fallback-only-87-1779291003",
+        "timestamp": 1779291003.4856205,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 831,
+        "mutation_id": "AB-fallback-only-86-1779291003",
+        "timestamp": 1779291003.2530713,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 830,
+        "mutation_id": "AB-fallback-only-85-1779291003",
+        "timestamp": 1779291003.0216587,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 829,
+        "mutation_id": "AB-fallback-only-84-1779291002",
+        "timestamp": 1779291002.7846353,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 828,
+        "mutation_id": "AB-fallback-only-83-1779291002",
+        "timestamp": 1779291002.552062,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 827,
+        "mutation_id": "AB-fallback-only-82-1779291002",
+        "timestamp": 1779291002.3254273,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 826,
+        "mutation_id": "AB-fallback-only-81-1779291002",
+        "timestamp": 1779291002.09396,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 825,
+        "mutation_id": "AB-fallback-only-80-1779291001",
+        "timestamp": 1779291001.8594294,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 824,
+        "mutation_id": "AB-fallback-only-79-1779291001",
+        "timestamp": 1779291001.6270604,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 823,
+        "mutation_id": "AB-fallback-only-78-1779291001",
+        "timestamp": 1779291001.3993874,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 822,
+        "mutation_id": "AB-fallback-only-77-1779291001",
+        "timestamp": 1779291001.1640565,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 821,
+        "mutation_id": "AB-fallback-only-76-1779291000",
+        "timestamp": 1779291000.9255369,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 820,
+        "mutation_id": "AB-fallback-only-75-1779291000",
+        "timestamp": 1779291000.6791646,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 819,
+        "mutation_id": "AB-fallback-only-74-1779291000",
+        "timestamp": 1779291000.4399338,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 818,
+        "mutation_id": "AB-fallback-only-73-1779291000",
+        "timestamp": 1779291000.207311,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 817,
+        "mutation_id": "AB-fallback-only-72-1779290999",
+        "timestamp": 1779290999.9698193,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 816,
+        "mutation_id": "AB-fallback-only-71-1779290999",
+        "timestamp": 1779290999.7350426,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 815,
+        "mutation_id": "AB-fallback-only-70-1779290999",
+        "timestamp": 1779290999.5003684,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 814,
+        "mutation_id": "AB-fallback-only-69-1779290999",
+        "timestamp": 1779290999.264739,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 813,
+        "mutation_id": "AB-fallback-only-68-1779290999",
+        "timestamp": 1779290999.032727,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 812,
+        "mutation_id": "AB-fallback-only-67-1779290998",
+        "timestamp": 1779290998.8044107,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 811,
+        "mutation_id": "AB-fallback-only-66-1779290998",
+        "timestamp": 1779290998.5758116,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 810,
+        "mutation_id": "AB-fallback-only-65-1779290998",
+        "timestamp": 1779290998.3330486,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 809,
+        "mutation_id": "AB-fallback-only-64-1779290998",
+        "timestamp": 1779290998.0920408,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 808,
+        "mutation_id": "AB-fallback-only-63-1779290997",
+        "timestamp": 1779290997.841776,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 807,
+        "mutation_id": "AB-fallback-only-62-1779290997",
+        "timestamp": 1779290997.6178873,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 806,
+        "mutation_id": "AB-fallback-only-61-1779290997",
+        "timestamp": 1779290997.3904622,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 805,
+        "mutation_id": "AB-fallback-only-60-1779290997",
+        "timestamp": 1779290997.1591265,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 804,
+        "mutation_id": "AB-fallback-only-59-1779290996",
+        "timestamp": 1779290996.9236386,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 803,
+        "mutation_id": "AB-fallback-only-58-1779290996",
+        "timestamp": 1779290996.6857598,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 802,
+        "mutation_id": "AB-fallback-only-57-1779290996",
+        "timestamp": 1779290996.4399211,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 801,
+        "mutation_id": "AB-fallback-only-56-1779290996",
+        "timestamp": 1779290996.2065363,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 800,
+        "mutation_id": "AB-fallback-only-55-1779290995",
+        "timestamp": 1779290995.978588,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 799,
+        "mutation_id": "AB-fallback-only-54-1779290995",
+        "timestamp": 1779290995.747421,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 798,
+        "mutation_id": "AB-fallback-only-53-1779290995",
+        "timestamp": 1779290995.5145652,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 797,
+        "mutation_id": "AB-fallback-only-52-1779290995",
+        "timestamp": 1779290995.2696924,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 796,
+        "mutation_id": "AB-fallback-only-51-1779290995",
+        "timestamp": 1779290995.0400887,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 795,
+        "mutation_id": "AB-fallback-only-50-1779290994",
+        "timestamp": 1779290994.8106885,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 794,
+        "mutation_id": "AB-fallback-only-49-1779290994",
+        "timestamp": 1779290994.582545,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 793,
+        "mutation_id": "AB-fallback-only-48-1779290994",
+        "timestamp": 1779290994.3316107,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 792,
+        "mutation_id": "AB-fallback-only-47-1779290994",
+        "timestamp": 1779290994.083248,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 791,
+        "mutation_id": "AB-fallback-only-46-1779290993",
+        "timestamp": 1779290993.8534622,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 790,
+        "mutation_id": "AB-fallback-only-45-1779290993",
+        "timestamp": 1779290993.624081,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 789,
+        "mutation_id": "AB-fallback-only-44-1779290993",
+        "timestamp": 1779290993.3868296,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 788,
+        "mutation_id": "AB-fallback-only-43-1779290993",
+        "timestamp": 1779290993.1466243,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 787,
+        "mutation_id": "AB-fallback-only-42-1779290992",
+        "timestamp": 1779290992.9150925,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 786,
+        "mutation_id": "AB-fallback-only-41-1779290992",
+        "timestamp": 1779290992.6610172,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 785,
+        "mutation_id": "AB-fallback-only-40-1779290992",
+        "timestamp": 1779290992.410546,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 784,
+        "mutation_id": "AB-fallback-only-39-1779290992",
+        "timestamp": 1779290992.1602676,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 783,
+        "mutation_id": "AB-fallback-only-38-1779290991",
+        "timestamp": 1779290991.9315627,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 782,
+        "mutation_id": "AB-fallback-only-37-1779290991",
+        "timestamp": 1779290991.7000556,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 781,
+        "mutation_id": "AB-fallback-only-36-1779290991",
+        "timestamp": 1779290991.4690135,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 780,
+        "mutation_id": "AB-fallback-only-35-1779290991",
+        "timestamp": 1779290991.2334757,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 779,
+        "mutation_id": "AB-fallback-only-34-1779290990",
+        "timestamp": 1779290990.9934742,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 778,
+        "mutation_id": "AB-fallback-only-33-1779290990",
+        "timestamp": 1779290990.7420611,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 777,
+        "mutation_id": "AB-fallback-only-32-1779290990",
+        "timestamp": 1779290990.4959846,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 776,
+        "mutation_id": "AB-fallback-only-31-1779290990",
+        "timestamp": 1779290990.255283,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 775,
+        "mutation_id": "AB-fallback-only-30-1779290990",
+        "timestamp": 1779290990.0178237,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 774,
+        "mutation_id": "AB-fallback-only-29-1779290989",
+        "timestamp": 1779290989.7715712,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 773,
+        "mutation_id": "AB-fallback-only-28-1779290989",
+        "timestamp": 1779290989.5032318,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 772,
+        "mutation_id": "AB-fallback-only-27-1779290989",
+        "timestamp": 1779290989.2633922,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 771,
+        "mutation_id": "AB-fallback-only-26-1779290989",
+        "timestamp": 1779290989.0063822,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 770,
+        "mutation_id": "AB-fallback-only-25-1779290988",
+        "timestamp": 1779290988.7580884,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 769,
+        "mutation_id": "AB-fallback-only-24-1779290988",
+        "timestamp": 1779290988.505217,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 768,
+        "mutation_id": "AB-fallback-only-23-1779290988",
+        "timestamp": 1779290988.2639275,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 767,
+        "mutation_id": "AB-fallback-only-22-1779290988",
+        "timestamp": 1779290988.0160198,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 766,
+        "mutation_id": "AB-fallback-only-21-1779290987",
+        "timestamp": 1779290987.768456,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 765,
+        "mutation_id": "AB-fallback-only-20-1779290987",
+        "timestamp": 1779290987.5195491,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 764,
+        "mutation_id": "AB-fallback-only-19-1779290987",
+        "timestamp": 1779290987.273175,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 763,
+        "mutation_id": "AB-fallback-only-18-1779290987",
+        "timestamp": 1779290987.0266368,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 762,
+        "mutation_id": "AB-fallback-only-17-1779290986",
+        "timestamp": 1779290986.772793,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 761,
+        "mutation_id": "AB-fallback-only-16-1779290986",
+        "timestamp": 1779290986.5292978,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 760,
+        "mutation_id": "AB-fallback-only-15-1779290986",
+        "timestamp": 1779290986.2780764,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 759,
+        "mutation_id": "AB-fallback-only-14-1779290986",
+        "timestamp": 1779290986.0335767,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 758,
+        "mutation_id": "AB-fallback-only-13-1779290985",
+        "timestamp": 1779290985.7793672,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 757,
+        "mutation_id": "AB-fallback-only-12-1779290985",
+        "timestamp": 1779290985.5346265,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 756,
+        "mutation_id": "AB-fallback-only-11-1779290985",
+        "timestamp": 1779290985.28058,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 755,
+        "mutation_id": "AB-fallback-only-10-1779290985",
+        "timestamp": 1779290985.0132484,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 754,
+        "mutation_id": "AB-fallback-only-9-1779290984",
+        "timestamp": 1779290984.7572076,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 753,
+        "mutation_id": "AB-fallback-only-8-1779290984",
+        "timestamp": 1779290984.512016,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 752,
+        "mutation_id": "AB-fallback-only-7-1779290984",
+        "timestamp": 1779290984.2556326,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 751,
+        "mutation_id": "AB-fallback-only-6-1779290984",
+        "timestamp": 1779290984.0082664,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 750,
+        "mutation_id": "AB-fallback-only-5-1779290983",
+        "timestamp": 1779290983.764856,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      },
+      {
+        "id": 749,
+        "mutation_id": "AB-fallback-only-4-1779290983",
+        "timestamp": 1779290983.5177886,
+        "semantic_ms": 1.0,
+        "behavioral_ms": 0.0,
+        "rollback_ms": 0.0
+      }
+    ]
+  },
+  "multi_metric_mutation_ids": {
+    "count": 0,
+    "samples": []
+  },
+  "inconsistency_count": 204
+}

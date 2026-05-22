@@ -1,0 +1,51 @@
+{
+  "created_metrics": 3,
+  "updated_mutation_id": 6,
+  "skipped": 6,
+  "samples_created": [
+    {
+      "mutation_id": "BR-20260520-75279E30",
+      "semantic_ms": 0.759,
+      "behavioral_ms": 196.601,
+      "rollback_ms": 0.0
+    },
+    {
+      "mutation_id": "BR-20260520-346E44EE",
+      "semantic_ms": 0.805,
+      "behavioral_ms": 198.074,
+      "rollback_ms": 0.0
+    },
+    {
+      "mutation_id": "BR-20260520-B17F08FF",
+      "semantic_ms": 0.913,
+      "behavioral_ms": 202.552,
+      "rollback_ms": 0.0
+    }
+  ],
+  "samples_updated": [
+    {
+      "id": 6,
+      "new_mutation_id": "BR-20260520-AB70280F"
+    },
+    {
+      "id": 5,
+      "new_mutation_id": "BR-20260520-D1B24777"
+    },
+    {
+      "id": 4,
+      "new_mutation_id": "BR-20260520-A94FB6A3"
+    },
+    {
+      "id": 3,
+      "new_mutation_id": "BR-20260520-27863677"
+    },
+    {
+      "id": 2,
+      "new_mutation_id": "BR-20260520-440A1C0E"
+    },
+    {
+      "id": 1,
+      "new_mutation_id": "BR-20260520-070C555C"
+    }
+  ]
+}

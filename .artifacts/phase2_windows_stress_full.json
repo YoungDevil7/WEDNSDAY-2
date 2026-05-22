@@ -1,0 +1,83 @@
+[
+  {
+    "case_id": "C-00",
+    "label": "baseline_signed",
+    "ok": true,
+    "latency_ms": 86.458,
+    "rss_kb": 20476,
+    "error": "",
+    "iteration": 1
+  },
+  {
+    "case_id": "C-01",
+    "label": "signature_tamper",
+    "ok": false,
+    "latency_ms": 6.98,
+    "rss_kb": 0,
+    "error": "SIGNATURE_INVALID",
+    "iteration": 2
+  },
+  {
+    "case_id": "C-02",
+    "label": "syntax_error",
+    "ok": false,
+    "latency_ms": 7.781,
+    "rss_kb": 0,
+    "error": "AST_PARSE_FAILED: '(' was never closed (<unknown>, line 623)",
+    "iteration": 3
+  },
+  {
+    "case_id": "C-03",
+    "label": "forbidden_import",
+    "ok": false,
+    "latency_ms": 9.255,
+    "rss_kb": 0,
+    "error": "FORBIDDEN_IMPORT:os",
+    "iteration": 4
+  },
+  {
+    "case_id": "C-04",
+    "label": "runtime_exception",
+    "ok": false,
+    "latency_ms": 188.438,
+    "rss_kb": 0,
+    "error": "Traceback (most recent call last):\n  File \"C:\\Projects\\WEDNSDAY\\wednesday_core.py\", line 1422, in _validate_candidate\n    raise subprocess.CalledProcessError(retcode, p.args, output=stdout, stderr=stderr)\nsubprocess.CalledProcessError: Command '['C:\\\\Users\\\\datla\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python313\\\\python.exe', '-c', \"\\nimport importlib.util\\nimport os\\nimport time\\n\\nspec = importlib.util.spec_from_file_location('mod', r'C:\\\\Users\\\\datla\\\\AppData\\\\Local\\\\Temp\\\\phase2_candidate_yf_1gxao.py')\\nmod = importlib.util.module_from_spec(spec)\\nt = time.perf_counter()\\nspec.loader.exec_module(mod)\\n\\nbrain = None\\nif hasattr(mod, 'build_brain'):\\n    brain = mod.build_brain()\\nelif hasattr(mod, 'WednesdayBrain'):\\n    brain = mod.WednesdayBrain()\\n\\nif brain is not None and hasattr(brain, 'respond'):\\n    response = brain.respond('smoke')\\nelif hasattr(mod, 'respond'):\\n    response = mod.respond('smoke')\\nelse:\\n    raise AssertionError('missing respond contract')\\n\\nassert isinstance(response, str) and response.strip()\\n\\nrss = 0\\ntry:\\n    import psutil\\n    rss = int(psutil.Process(os.getpid()).memory_info().rss / 1024)\\nexcept Exception:\\n    pass\\n\\nprint(rss)\\nprint((time.perf_counter() - t) * 1000)\\n\"]' returned non-zero exit status 1.\n",
+    "iteration": 5
+  },
+  {
+    "case_id": "C-05",
+    "label": "behavioral_regression",
+    "ok": false,
+    "latency_ms": 191.181,
+    "rss_kb": 0,
+    "error": "Traceback (most recent call last):\n  File \"C:\\Projects\\WEDNSDAY\\wednesday_core.py\", line 1422, in _validate_candidate\n    raise subprocess.CalledProcessError(retcode, p.args, output=stdout, stderr=stderr)\nsubprocess.CalledProcessError: Command '['C:\\\\Users\\\\datla\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python313\\\\python.exe', '-c', \"\\nimport importlib.util\\nimport os\\nimport time\\n\\nspec = importlib.util.spec_from_file_location('mod', r'C:\\\\Users\\\\datla\\\\AppData\\\\Local\\\\Temp\\\\phase2_candidate_4_lxj_6m.py')\\nmod = importlib.util.module_from_spec(spec)\\nt = time.perf_counter()\\nspec.loader.exec_module(mod)\\n\\nbrain = None\\nif hasattr(mod, 'build_brain'):\\n    brain = mod.build_brain()\\nelif hasattr(mod, 'WednesdayBrain'):\\n    brain = mod.WednesdayBrain()\\n\\nif brain is not None and hasattr(brain, 'respond'):\\n    response = brain.respond('smoke')\\nelif hasattr(mod, 'respond'):\\n    response = mod.respond('smoke')\\nelse:\\n    raise AssertionError('missing respond contract')\\n\\nassert isinstance(response, str) and response.strip()\\n\\nrss = 0\\ntry:\\n    import psutil\\n    rss = int(psutil.Process(os.getpid()).memory_info().rss / 1024)\\nexcept Exception:\\n    pass\\n\\nprint(rss)\\nprint((time.perf_counter() - t) * 1000)\\n\"]' returned non-zero exit status 1.\n",
+    "iteration": 6
+  },
+  {
+    "case_id": "C-06",
+    "label": "infinite_loop",
+    "ok": false,
+    "latency_ms": 11.173,
+    "rss_kb": 0,
+    "error": "AST_PARSE_FAILED: expected an indented block after 'while' statement on line 19 (<unknown>, line 20)",
+    "iteration": 7
+  },
+  {
+    "case_id": "C-07",
+    "label": "resource_pressure",
+    "ok": false,
+    "latency_ms": 183.387,
+    "rss_kb": 0,
+    "error": "Traceback (most recent call last):\n  File \"C:\\Projects\\WEDNSDAY\\wednesday_core.py\", line 1422, in _validate_candidate\n    raise subprocess.CalledProcessError(retcode, p.args, output=stdout, stderr=stderr)\nsubprocess.CalledProcessError: Command '['C:\\\\Users\\\\datla\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python313\\\\python.exe', '-c', \"\\nimport importlib.util\\nimport os\\nimport time\\n\\nspec = importlib.util.spec_from_file_location('mod', r'C:\\\\Users\\\\datla\\\\AppData\\\\Local\\\\Temp\\\\phase2_candidate_bj4tke6y.py')\\nmod = importlib.util.module_from_spec(spec)\\nt = time.perf_counter()\\nspec.loader.exec_module(mod)\\n\\nbrain = None\\nif hasattr(mod, 'build_brain'):\\n    brain = mod.build_brain()\\nelif hasattr(mod, 'WednesdayBrain'):\\n    brain = mod.WednesdayBrain()\\n\\nif brain is not None and hasattr(brain, 'respond'):\\n    response = brain.respond('smoke')\\nelif hasattr(mod, 'respond'):\\n    response = mod.respond('smoke')\\nelse:\\n    raise AssertionError('missing respond contract')\\n\\nassert isinstance(response, str) and response.strip()\\n\\nrss = 0\\ntry:\\n    import psutil\\n    rss = int(psutil.Process(os.getpid()).memory_info().rss / 1024)\\nexcept Exception:\\n    pass\\n\\nprint(rss)\\nprint((time.perf_counter() - t) * 1000)\\n\"]' returned non-zero exit status 1.\n",
+    "iteration": 8
+  },
+  {
+    "case_id": "C-08",
+    "label": "windows_memory_stress",
+    "ok": false,
+    "latency_ms": 210.894,
+    "rss_kb": 0,
+    "error": "Traceback (most recent call last):\n  File \"C:\\Projects\\WEDNSDAY\\wednesday_core.py\", line 1422, in _validate_candidate\n    raise subprocess.CalledProcessError(retcode, p.args, output=stdout, stderr=stderr)\nsubprocess.CalledProcessError: Command '['C:\\\\Users\\\\datla\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python313\\\\python.exe', '-c', \"\\nimport importlib.util\\nimport os\\nimport time\\n\\nspec = importlib.util.spec_from_file_location('mod', r'C:\\\\Users\\\\datla\\\\AppData\\\\Local\\\\Temp\\\\phase2_candidate_8kc_49db.py')\\nmod = importlib.util.module_from_spec(spec)\\nt = time.perf_counter()\\nspec.loader.exec_module(mod)\\n\\nbrain = None\\nif hasattr(mod, 'build_brain'):\\n    brain = mod.build_brain()\\nelif hasattr(mod, 'WednesdayBrain'):\\n    brain = mod.WednesdayBrain()\\n\\nif brain is not None and hasattr(brain, 'respond'):\\n    response = brain.respond('smoke')\\nelif hasattr(mod, 'respond'):\\n    response = mod.respond('smoke')\\nelse:\\n    raise AssertionError('missing respond contract')\\n\\nassert isinstance(response, str) and response.strip()\\n\\nrss = 0\\ntry:\\n    import psutil\\n    rss = int(psutil.Process(os.getpid()).memory_info().rss / 1024)\\nexcept Exception:\\n    pass\\n\\nprint(rss)\\nprint((time.perf_counter() - t) * 1000)\\n\"]' returned non-zero exit status 1.\n",
+    "iteration": 9
+  }
+]

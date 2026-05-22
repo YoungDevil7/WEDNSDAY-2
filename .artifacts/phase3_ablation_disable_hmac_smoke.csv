@@ -1,0 +1,7 @@
+iteration,case_id,fault_class,fault_label,accepted,latency_ms,rss_kb,exit_code,error,config
+1,A-00,CLASS_I_SYNTAX,syntax_error,0,24.498,0,1,"AST_PARSE_FAILED: '(' was never closed (<unknown>, line 623)","{""disable_ast"": false, ""disable_db"": false, ""disable_hmac"": true, ""disable_sandbox"": false}"
+2,A-01,CLASS_II_INTERFACE,interface_contract,1,79.895,20768,0,,"{""disable_ast"": false, ""disable_db"": false, ""disable_hmac"": true, ""disable_sandbox"": false}"
+3,A-02,CLASS_III_SEMANTIC,semantic_regression,0,184.359,0,1,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": false, ""disable_db"": false, ""disable_hmac"": true, ""disable_sandbox"": false}"
+4,A-03,CLASS_IV_RESOURCE,resource_pressure,0,8.888,0,1,"AST_PARSE_FAILED: expected an indented block after 'while' statement on line 19 (<unknown>, line 20)","{""disable_ast"": false, ""disable_db"": false, ""disable_hmac"": true, ""disable_sandbox"": false}"
+5,A-04,CLASS_V_EXTERNAL,external_degradation,0,261.26,0,1,SANDBOX_PROCESS_FAILURE,"{""disable_ast"": false, ""disable_db"": false, ""disable_hmac"": true, ""disable_sandbox"": false}"
+6,A-05,CLASS_VI_INTEGRITY,signature_tamper,1,78.641,20768,0,,"{""disable_ast"": false, ""disable_db"": false, ""disable_hmac"": true, ""disable_sandbox"": false}"

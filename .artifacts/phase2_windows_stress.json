@@ -1,0 +1,38 @@
+[
+  {
+    "case_id": "C-00",
+    "label": "baseline_signed",
+    "ok": true,
+    "latency_ms": 85.827,
+    "rss_kb": 20700,
+    "error": "",
+    "iteration": 1
+  },
+  {
+    "case_id": "C-01",
+    "label": "signature_tamper",
+    "ok": false,
+    "latency_ms": 6.759,
+    "rss_kb": 0,
+    "error": "SIGNATURE_INVALID",
+    "iteration": 2
+  },
+  {
+    "case_id": "C-02",
+    "label": "syntax_error",
+    "ok": false,
+    "latency_ms": 7.107,
+    "rss_kb": 0,
+    "error": "AST_PARSE_FAILED: '(' was never closed (<unknown>, line 623)",
+    "iteration": 3
+  },
+  {
+    "case_id": "C-03",
+    "label": "forbidden_import",
+    "ok": false,
+    "latency_ms": 7.093,
+    "rss_kb": 0,
+    "error": "FORBIDDEN_IMPORT:os",
+    "iteration": 4
+  }
+]
