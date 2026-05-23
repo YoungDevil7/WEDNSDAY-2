@@ -26,9 +26,12 @@ import threading
 import time
 import traceback
 import wave
+from contextlib import contextmanager
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
+
+from affective_regulation import AffectiveRegulationLayer
 
 try:
     import numpy as np
@@ -290,8 +293,21 @@ class FieldStateDB:
         self.db_path = db_path
         self._init_schema()
 
+    @contextmanager
     def _connect(self) -> sqlite3.Connection:
-        return sqlite3.connect(self.db_path)
+        # Enable WAL and reasonable synchronous settings for durability
+        conn = sqlite3.connect(self.db_path, timeout=30)
+        try:
+            try:
+                conn.execute("PRAGMA foreign_keys = ON")
+                conn.execute("PRAGMA journal_mode = WAL")
+                conn.execute("PRAGMA synchronous = NORMAL")
+            except Exception:
+                # best-effort; don't fail open if pragmas are unsupported
+                pass
+            yield conn
+        finally:
+            conn.close()
 
     def _init_schema(self) -> None:
         with self._connect() as conn:
@@ -399,6 +415,30 @@ class FieldStateDB:
                 )
                 """
             )
+            conn.execute(
+                """
+                CREATE TABLE IF NOT EXISTS affective_state_snapshots (
+                    id INTEGER PRIMARY KEY AUTOINCREMENT,
+                    timestamp REAL NOT NULL,
+                    internal_state TEXT NOT NULL,
+                    affective_state TEXT NOT NULL,
+                    value_formation TEXT NOT NULL,
+                    salience TEXT NOT NULL,
+                    memory TEXT NOT NULL,
+                    goals TEXT NOT NULL,
+                    reflection TEXT NOT NULL,
+                    homeostasis TEXT NOT NULL,
+                    identity TEXT NOT NULL,
+                    regulation_actions TEXT NOT NULL
+                )
+                """
+            )
+            try:
+                cols = [r[1] for r in conn.execute("PRAGMA table_info(affective_state_snapshots)").fetchall()]
+                if "value_formation" not in cols:
+                    conn.execute("ALTER TABLE affective_state_snapshots ADD COLUMN value_formation TEXT")
+            except Exception:
+                pass
             conn.commit()
 
     def log_ripple(
@@ -531,36 +571,45 @@ class FieldStateDB:
     ) -> None:
         cpu_percent = float(environment_snapshot.get("metabolic", {}).get("cpu_percent", 0.0))
         memory_percent = float(environment_snapshot.get("metabolic", {}).get("memory_percent", 0.0))
-        with self._connect() as conn:
-            conn.execute(
-                """
-                INSERT INTO causal_regressions (
-                    timestamp,
-                    mutation_type,
-                    failure_type,
-                    cpu_percent,
-                    memory_percent,
-                    latency_ms,
-                    rss_kb,
-                    branch_name,
-                    semantic_summary,
-                    environment_snapshot
-                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-                """,
-                (
-                    _now_iso(),
-                    mutation_type,
-                    failure_type,
-                    cpu_percent,
-                    memory_percent,
-                    float(latency_ms),
-                    int(rss_kb),
-                    branch_name,
-                    json.dumps(semantic_summary, ensure_ascii=True),
-                    json.dumps(environment_snapshot, ensure_ascii=True),
-                ),
-            )
-            conn.commit()
+        try:
+            with self._connect() as conn:
+                conn.execute(
+                    """
+                    INSERT INTO causal_regressions (
+                        timestamp,
+                        mutation_type,
+                        failure_type,
+                        cpu_percent,
+                        memory_percent,
+                        latency_ms,
+                        rss_kb,
+                        branch_name,
+                        semantic_summary,
+                        environment_snapshot
+                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                    """,
+                    (
+                        _now_iso(),
+                        mutation_type,
+                        failure_type,
+                        cpu_percent,
+                        memory_percent,
+                        float(latency_ms),
+                        int(rss_kb),
+                        branch_name,
+                        json.dumps(semantic_summary, ensure_ascii=True),
+                        json.dumps(environment_snapshot, ensure_ascii=True),
+                    ),
+                )
+                conn.commit()
+        except Exception as e:
+            try:
+                import traceback
+
+                tb = traceback.format_exc()
+                print(f"[DB ERROR] log_causal_regression failed: {e}\n{tb}")
+            except Exception:
+                print(f"[DB ERROR] log_causal_regression failed: {e}")
 
     def log_mutation_metrics(
         self,
@@ -695,6 +744,70 @@ class FieldStateDB:
                 (candidate_state_hash,),
             ).fetchone()
         return row[0] if row else None
+
+    def log_affective_snapshot(self, snapshot: dict[str, Any]) -> None:
+        with self._connect() as conn:
+            conn.execute(
+                """
+                INSERT INTO affective_state_snapshots (
+                    timestamp,
+                    internal_state,
+                    affective_state,
+                    value_formation,
+                    salience,
+                    memory,
+                    goals,
+                    reflection,
+                    homeostasis,
+                    identity,
+                    regulation_actions
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                """,
+                (
+                    float(snapshot.get("timestamp", time.time())),
+                    json.dumps(snapshot.get("internal_state", {}), ensure_ascii=True),
+                    json.dumps(snapshot.get("affective_state", {}), ensure_ascii=True),
+                    json.dumps(snapshot.get("value_formation", {}), ensure_ascii=True),
+                    json.dumps(snapshot.get("salience", {}), ensure_ascii=True),
+                    json.dumps(snapshot.get("memory", {}), ensure_ascii=True),
+                    json.dumps(snapshot.get("goals", {}), ensure_ascii=True),
+                    json.dumps(snapshot.get("reflection", {}), ensure_ascii=True),
+                    json.dumps(snapshot.get("homeostasis", {}), ensure_ascii=True),
+                    json.dumps(snapshot.get("identity", {}), ensure_ascii=True),
+                    json.dumps(snapshot.get("regulation_actions", []), ensure_ascii=True),
+                ),
+            )
+            conn.commit()
+
+    def recent_affective_snapshots(self, limit: int = 16) -> list[dict[str, Any]]:
+        with self._connect() as conn:
+            rows = conn.execute(
+                """
+                SELECT timestamp, internal_state, affective_state, value_formation, salience, memory, goals, reflection, homeostasis, identity, regulation_actions
+                FROM affective_state_snapshots
+                ORDER BY id DESC
+                LIMIT ?
+                """,
+                (int(limit),),
+            ).fetchall()
+        snapshots: list[dict[str, Any]] = []
+        for row in rows:
+            snapshots.append(
+                {
+                    "timestamp": row[0],
+                    "internal_state": json.loads(row[1]) if row[1] else {},
+                    "affective_state": json.loads(row[2]) if row[2] else {},
+                    "value_formation": json.loads(row[3]) if row[3] else {},
+                    "salience": json.loads(row[4]) if row[4] else {},
+                    "memory": json.loads(row[5]) if row[5] else {},
+                    "goals": json.loads(row[6]) if row[6] else {},
+                    "reflection": json.loads(row[7]) if row[7] else {},
+                    "homeostasis": json.loads(row[8]) if row[8] else {},
+                    "identity": json.loads(row[9]) if row[9] else {},
+                    "regulation_actions": json.loads(row[10]) if row[10] else [],
+                }
+            )
+        return snapshots
 
 
 def _attempt_restore_from_db(db: FieldStateDB) -> bool:
@@ -2157,10 +2270,20 @@ class WednesdayReflexArc:
         )
         self.mutation_engine = MutationEngine(self.db)
         self.brain = self._load_brain()
+        self.arl = AffectiveRegulationLayer(self.db, identity_seed=self._identity_context())
         self.running = threading.Event()
         self.running.set()
         self._loop_thread: threading.Thread | None = None
         self._baseline = self.db.latest_baseline() or {}
+
+    def _identity_context(self) -> dict[str, Any]:
+        return {
+            "name": "WEDNESDAY",
+            "version": getattr(self.brain, "version", None) if hasattr(self, "brain") else None,
+            "capabilities": ["homeostasis", "persistent_cognition", "rollback_safety", "sandboxed_self_modification"],
+            "protected_knowledge": ["respond", "build_brain", "TRACKING_STRUCTURES", "rollback_safety"],
+            "stable_preferences": ["coherence", "continuity", "stability", "traceability"],
+        }
 
     def _load_brain(self) -> Any:
         # Verify the on-disk signature first (raises on invalid signature)
@@ -2248,6 +2371,16 @@ class WednesdayReflexArc:
             self._process_voice_if_any(wavefront)
         if any(tag in anomalies for tag in ["workspace_delta", "cpu_spike", "ram_spike"]):
             outcome = self.mutation_engine.mutate_once(wavefront, self._baseline)
+            self.arl.record_outcome(
+                {
+                    "accepted": outcome.accepted,
+                    "status": "accepted" if outcome.accepted else "rejected",
+                    "reason": outcome.reason,
+                    "version": outcome.version,
+                    "branch_name": outcome.branch_name,
+                    "score": outcome.score,
+                }
+            )
             if outcome.accepted:
                 self.brain = self._load_brain()
                 self._baseline = self.db.latest_baseline() or self._baseline
@@ -2261,12 +2394,25 @@ class WednesdayReflexArc:
             while self.running.is_set():
                 try:
                     wavefront, anomalies = self._wavefront_snapshot()
+                    self.arl.observe(wavefront, anomalies=anomalies, identity=self._identity_context())
                     if anomalies:
                         self._gate(wavefront, anomalies)
                     else:
                         # Still poll voice queue in case callback enqueued between wave snapshots.
                         self._process_voice_if_any(wavefront)
                 except Exception:
+                    try:
+                        self.arl.observe(
+                            {
+                                "workspace": {"error": "core_loop_exception"},
+                                "metabolic": self.metabolic_sensor.sample(),
+                                "acoustic": self.acoustic_skin.sample_wavefront(),
+                            },
+                            anomalies=["core_loop_exception"],
+                            identity=self._identity_context(),
+                        )
+                    except Exception:
+                        pass
                     self.db.log_ripple(
                         workspace_state={"error": "core_loop_exception"},
                         metabolic_state=self.metabolic_sensor.sample(),
@@ -2294,6 +2440,8 @@ class WednesdayReflexArc:
             "db_path": str(DB_PATH),
             "sandbox_path": str(SANDBOX_PATH),
             "baseline": self._baseline,
+            "affective_regulation": self.arl.snapshot(),
+            "value_formation": self.arl.value_layer.snapshot(),
         }
 
 

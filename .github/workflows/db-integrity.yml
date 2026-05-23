@@ -1,0 +1,35 @@
+name: DB Integrity Check
+
+on:
+  schedule:
+    - cron: '0 2 * * *' # daily at 02:00 UTC
+  workflow_dispatch: {}
+
+jobs:
+  check-db:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+
+      - name: Install requirements
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f config/requirements.txt ]; then pip install -r config/requirements.txt; fi
+
+      - name: Run DB integrity checker
+        run: |
+          python scripts/check_db_integrity.py || true
+        continue-on-error: true
+
+      - name: Upload outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: db-integrity-outputs
+          path: outputs/
